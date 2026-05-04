@@ -2,23 +2,104 @@
 <html lang="ko">
 <head>
     <meta charset="UTF-8">
-    <title>나의 리뷰 웹사이트</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- 모바일 최적화 추가 -->
+    <title>금융 & AI 전략 연구소</title>
     <style>
-        body { font-family: sans-serif; line-height: 1.6; padding: 20px; background-color: #f4f4f4; }
-        .container { max-width: 600px; margin: auto; background: white; padding: 20px; border-radius: 10px; shadow: 0 0 10px rgba(0,0,0,0.1); }
-        h1 { color: #333; text-align: center; }
-        .review-card { border-bottom: 1px solid #eee; padding: 10px 0; }
-        .admin-btn { display: block; width: 100px; margin: 20px auto; padding: 10px; background: #007bff; color: white; text-align: center; text-decoration: none; border-radius: 5px; }
+        /* [핵심 1] 전체적인 분위기 정의 (깔끔한 폰트 & 고급스런 배경색) */
+        body { 
+            font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; /* 한국어 깔끔한 폰트 스택 */
+            line-height: 1.8; /* 가독성을 위한 줄 간격 확대 */
+            padding: 40px 20px; /* 여유로운 여백 */
+            background-color: #f0f2f5; /* 약간 회색빛 도는 배경으로 눈 보호 */
+            color: #333;
+            margin: 0;
+        }
+
+        /* [핵심 2] 메인 컨테이너 디자인 (카드 뉴스 느낌의 레이아웃) */
+        .container { 
+            max-width: 800px; /* 조금 더 넓게 */
+            margin: auto; 
+            background: white; 
+            padding: 40px; 
+            border-radius: 20px; /* 둥근 모서리로 부드럽게 */
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05); /* 아주 은은하고 고급스런 그림자 효과 */
+        }
+
+        h1 { 
+            color: #1a202c; /* 짙은 네이비 블루로 신뢰감 */
+            text-align: center; 
+            font-size: 2.5rem; 
+            margin-bottom: 40px;
+            font-weight: 800;
+        }
+
+        h2 {
+            font-size: 1.2rem;
+            color: #555;
+            border-bottom: 2px solid #007bff; /* 제목 아래 파란색 밑줄 포인트 */
+            padding-bottom: 10px;
+            margin-top: 30px;
+        }
+
+        /* [핵심 3] 리뷰 카드 디자인 (개별 후기 강조) */
+        .review-card { 
+            background-color: #f8f9fa; /* 리뷰 배경을 약간 다르게 */
+            padding: 20px; 
+            border-radius: 12px; 
+            margin-bottom: 20px; 
+            border: 1px solid #eee; /* 아주 연한 테두리 */
+            transition: transform 0.2s; /* 마우스를 올렸을 때 애니메이션 */
+        }
+
+        .review-card:hover {
+            transform: translateY(-5px); /* 마우스를 올리면 위로 슥 올라가는 효과 */
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1); /* 그림자도 더 진해짐 */
+        }
+
+        .review-card strong { 
+            color: #2c3e50; /* 사용자 이름 색상 */
+            font-size: 1.1rem;
+        }
+
+        .review-text {
+            color: #555;
+            margin-top: 8px;
+        }
+
+        /* [핵심 4] 버튼 디자인 (클릭하고 싶게 만드는 깔끔한 버튼) */
+        .admin-btn { 
+            display: inline-block; /* 너비를 글자 크기에 맞춤 */
+            width: auto; 
+            margin: 30px auto 0; /* 중앙 정렬 */
+            padding: 12px 24px; 
+            background-color: #007bff; /* 신뢰감 있는 파란색 */
+            color: white; 
+            text-align: center; 
+            text-decoration: none; 
+            border-radius: 50px; /* 완전 둥근 버튼 */
+            font-weight: bold;
+            font-size: 1rem;
+            transition: background-color 0.2s, box-shadow 0.2s;
+            display: flex; /* 내부 중앙 정렬 */
+            justify-content: center;
+        }
+
+        .admin-btn:hover {
+            background-color: #0056b3; /* 마우스 올리면 더 짙은 파란색 */
+            box-shadow: 0 4px 10px rgba(0,123,255,0.3); /* 파란색 그림자 효과 */
+        }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>📊 금융 & AI 전략 연구소</h1> <!-- 제목 변경 -->
+        <h1>📊 금융 & AI 전략 연구소</h1>
+
+        <h2>⭐ 최신 고객 후기</h2>
         <div class="review-card">
-            <p><strong>김철수:</strong> "정말 최고의 서비스예요! 강력 추천합니다."</p>
+            <p><strong>김철수:</strong> <span class="review-text">"정말 최고의 서비스예요! 강력 추천합니다."</span></p>
         </div>
         <div class="review-card">
-            <p><strong>박주형:</strong> "OpenClaw 에이전트를 활용한 자동화 기능이 아주 인상적입니다!"</p> <!-- 새 리뷰 추가 -->
+            <p><strong>박주형:</strong> <span class="review-text">"OpenClaw 에이전트를 활용한 자동화 기능이 아주 인상적입니다!"</span></p>
         </div>
         
         <a href="#" class="admin-btn" onclick="alert('로그인이 필요합니다!')">관리자 로그인</a>
